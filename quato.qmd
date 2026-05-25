@@ -1,0 +1,30 @@
+---
+title: "Thoughts on Data Science"
+author: "Lingyu Shuai"
+format: html
+editor: visual
+---
+
+# Part I : Answer the question
+
+I think being a data scientists work to collect, clean, analyze, and visualize data in order to discover valuable information. Data scientists and statisticians both can analyze data, use statistical methods, and need to interpret results. Statisticians focus more on probability theory and statistical inference. DS focus more on coding, machine learning, data cleaning, and practical applications. I think I tend to skew more toward statisticians.
+
+# Part II: R Code Section
+
+```{r}
+y <- density(iris$Petal.Width)
+```
+
+First, I check the class, type, and structure of the object y.
+
+```{r}
+class(y)
+typeof(y)
+str(y)
+```
+
+Next, I plot the density estimate.
+
+```{r echo=FALSE}
+plot(y)
+```
