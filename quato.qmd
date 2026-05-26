@@ -25,6 +25,6 @@ str(y)
 
 Next, I plot the density estimate.
 
-```{r echo=FALSE}
+```{r,echo=FALSE}
 plot(y)
 ```
